@@ -1,0 +1,17 @@
+/.lake/
+*.olean
+*.ilean
+*.olean.*
+*.ir
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+/paper/build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc

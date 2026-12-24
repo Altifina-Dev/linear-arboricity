@@ -1,0 +1,15 @@
+name = "linearArboricity"
+version = "0.1.0"
+defaultTargets = ["LinearArboricity"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "LinearArboricity"
+globs = ["LinearArboricity.Full"]
