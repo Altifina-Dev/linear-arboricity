@@ -9,14 +9,14 @@ Guantao Chen, Frederic Folz and Songling Shan
 Manuscript v44, 22 December 2026 · [BibTeX](paper/citation.bib)
 
 A **linear forest** is a graph whose components are paths. A single vertex
-counts as a path. The linear arboricity $\operatorname{la}(G)$ is the least
+counts as a path. The linear arboricity $\mathrm{la}(G)$ is the least
 number of linear forests whose edge sets partition the edges of $G$.
 
 There is an absolute constant $d_0$ such that every finite simple graph $G$
 of maximum degree $\Delta \ge d_0$ satisfies
 
 $$
-\operatorname{la}(G) \le \left\lceil \frac{\Delta+1}{2} \right\rceil .
+\mathrm{la}(G) \le \left\lceil \frac{\Delta+1}{2} \right\rceil .
 $$
 
 The threshold is independent of the number of vertices. For nonempty
